@@ -8,6 +8,7 @@ Veri [Ortak Alan](https://ortakalan.io/veri/)'dan gelir: TÜİK, TCMB, ÇSGB ve 
 
 - MCP sunucusu: `https://ortakalan.io/mcp` (Streamable HTTP, kimlik doğrulama yok; MCP Registry: `io.ortakalan/ortak-alan`)
 - JSON API: https://ortakalan.io/veri/api/
+- Tarayıcıda gezin: [Türkiye veri tabanı](https://ortakalan.io/veri/veri-tabani/) (arama, grafik, kaynak tablo, CSV/Excel/JSON)
 - Bütün veri setleri: [VERILER.md](VERILER.md) (tablo olarak: [veriler.csv](veriler.csv))
 - LLM rehberi: https://ortakalan.io/llms-full.txt
 
