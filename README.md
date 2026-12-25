@@ -60,7 +60,9 @@ Aynı kod kopyalanabilir haliyle: [ornekler/api-python.md](ornekler/api-python.m
 <tr><td width="50%" valign="top"><img src="gorseller/ikon/kultur.webp" width="56" alt=""><br><b>Kültür ve turizm</b><br><a href="https://ortakalan.io/veri/sinema-tiyatro-seyirci-sayisi/">sinema ve tiyatro</a> · <a href="https://ortakalan.io/veri/turizm-geliri-ziyaretci-sayisi/">turizm geliri</a> · <a href="https://ortakalan.io/veri/en-cok-turist-gonderen-ulkeler/">turist gönderen ülkeler</a></td><td width="50%" valign="top"><br><b>Hepsi tek listede</b><br><a href="VERILER.md">47 veri seti</a> · <a href="veriler.csv">CSV liste</a> · <a href="https://ortakalan.io/veri/api/index.json">makine okur liste</a></td></tr>
 </table>
 
-Aradığın tablo yok mu? TÜİK ve TCMB'nin resmî servisleri bütün serilere iner; ikisi de ücretsiz hesap ve anahtar ister. Adımlar: [TÜİK API var mı?](https://ortakalan.io/veri/api/)
+**330 TÜİK tablosu daha:** [TÜİK kataloğu](https://ortakalan.io/veri/tuik/) 36 konuda tabloları CSV, Excel ve JSON olarak verir. Makine okur liste: [tuik-tablolari.json](https://ortakalan.io/veri/api/tuik-tablolari.json). MCP'de `veri_seri` aracına tablonun `tuik-` ile başlayan adını ver.
+
+Orada da yoksa TÜİK ve TCMB'nin resmî servisleri bütün serilere iner; ikisi de ücretsiz hesap ve anahtar ister. Adımlar: [TÜİK API var mı?](https://ortakalan.io/veri/api/)
 
 ## Kurulum
 
